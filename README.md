@@ -24,7 +24,7 @@ The dashboard provides an easy-to-understand overview of hotel booking performan
 ## 📊 Dashboard Preview
 
 <p align="center">
-  <img src="dashboard.png" alt="Hotel Booking Power BI Dashboard" width="100%" />
+  <img src="C:\Users\kushw\OneDrive\Pictures\Screenshots\Screenshot 2026-11-29 155900.png" alt="Hotel Booking Power BI Dashboard" width="100%" />
 </p>
 
 <p align="center">
